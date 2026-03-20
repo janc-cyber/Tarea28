@@ -3,7 +3,7 @@ name: Notificacion a ntfy.sh
 on:
   push:
     branches:
-      - maingit remote -v
+      - main
 
 jobs:
   notificar:
@@ -16,7 +16,7 @@ jobs:
       - name: Enviar notificacion a ntfy.sh
         run: |
           curl -X POST https://ntfy.sh/devops-itla \
-            -H "Title: ✅ Nuevo push en main" \
+            -H "Title: Nuevo push en main" \
             -H "Priority: default" \
             -H "Tags: white_check_mark,rocket" \
             -d "Se subio codigo nuevo al repositorio: ${{ github.repository }} por ${{ github.actor }}"
