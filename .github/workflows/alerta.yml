@@ -3,7 +3,7 @@ name: Notificacion a ntfy.sh
 on:
   push:
     branches:
-      - main
+      - maingit remote -v
 
 jobs:
   notificar:
